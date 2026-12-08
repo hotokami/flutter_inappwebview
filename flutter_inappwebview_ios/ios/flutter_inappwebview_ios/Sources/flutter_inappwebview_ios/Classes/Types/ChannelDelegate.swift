@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import Flutter
 
 public class ChannelDelegate: FlutterMethodCallDelegate, Disposable {
     var channel: FlutterMethodChannel?

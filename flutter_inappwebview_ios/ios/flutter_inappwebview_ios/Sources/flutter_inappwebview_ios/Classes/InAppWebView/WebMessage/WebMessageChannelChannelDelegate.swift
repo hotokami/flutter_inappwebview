@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import Flutter
 
 public class WebMessageChannelChannelDelegate: ChannelDelegate {
     private weak var webMessageChannel: WebMessageChannel?

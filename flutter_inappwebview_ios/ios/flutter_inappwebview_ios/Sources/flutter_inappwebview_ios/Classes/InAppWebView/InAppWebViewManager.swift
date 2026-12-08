@@ -7,6 +7,7 @@
 
 import Foundation
 import WebKit
+import Flutter
 
 public class InAppWebViewManager: ChannelDelegate {
     static let METHOD_CHANNEL_NAME = "com.pichillilorenzo/flutter_inappwebview_manager"

@@ -7,6 +7,7 @@
 
 import Foundation
 import WebKit
+import Flutter
 
 public class WebViewChannelDelegate: ChannelDelegate {
     private weak var webView: InAppWebView?

@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import Flutter
 
 extension URLRequest {
     public init(fromPluginMap: [String:Any?]) {

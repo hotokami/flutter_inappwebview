@@ -6,6 +6,8 @@
 //
 
 import Foundation
+import UIKit
+import Flutter
 
 public class InAppBrowserMenuItem: NSObject {
     var id: Int64

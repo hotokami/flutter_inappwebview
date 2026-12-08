@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import Flutter
 
 public class CredentialDatabase: ChannelDelegate {
     static let METHOD_CHANNEL_NAME = "com.pichillilorenzo/flutter_inappwebview_credential_database"

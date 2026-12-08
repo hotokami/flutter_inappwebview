@@ -6,6 +6,8 @@
 //
 
 import Foundation
+import UIKit
+import Flutter
 
 public enum PrintJobState: Int {
     case created = 1

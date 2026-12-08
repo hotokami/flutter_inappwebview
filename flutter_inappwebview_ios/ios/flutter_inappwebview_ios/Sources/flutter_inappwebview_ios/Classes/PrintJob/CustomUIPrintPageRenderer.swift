@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import UIKit
 
 public class CustomUIPrintPageRenderer: UIPrintPageRenderer {
     private var _numberOfPages: Int?

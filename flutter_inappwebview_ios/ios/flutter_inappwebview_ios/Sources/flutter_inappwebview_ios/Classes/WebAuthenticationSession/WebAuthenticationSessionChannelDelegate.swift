@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import Flutter
 
 public class WebAuthenticationSessionChannelDelegate: ChannelDelegate {
     private weak var webAuthenticationSession: WebAuthenticationSession?

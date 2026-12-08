@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import Flutter
 
 public class FindInteractionChannelDelegate: ChannelDelegate {
     private weak var findInteractionController: FindInteractionController?

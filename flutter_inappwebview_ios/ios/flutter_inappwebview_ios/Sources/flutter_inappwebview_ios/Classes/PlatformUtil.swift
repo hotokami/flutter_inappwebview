@@ -6,6 +6,8 @@
 //
 
 import Foundation
+import UIKit
+import Flutter
 
 public class PlatformUtil: ChannelDelegate {
     static let METHOD_CHANNEL_NAME = "com.pichillilorenzo/flutter_inappwebview_platformutil"

@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import Flutter
 
 public class HeadlessInAppWebView: Disposable {
     static let METHOD_CHANNEL_NAME_PREFIX = "com.pichillilorenzo/flutter_headless_inappwebview_"

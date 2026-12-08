@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import Flutter
 
 public class HeadlessWebViewChannelDelegate: ChannelDelegate {
     private weak var headlessWebView: HeadlessInAppWebView?

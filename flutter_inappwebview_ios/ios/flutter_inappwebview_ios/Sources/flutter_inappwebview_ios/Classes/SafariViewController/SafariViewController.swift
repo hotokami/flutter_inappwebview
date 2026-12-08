@@ -7,6 +7,7 @@
 
 import Foundation
 import SafariServices
+import Flutter
 
 @available(iOS 9.0, *)
 public class SafariViewController: SFSafariViewController, SFSafariViewControllerDelegate, Disposable {

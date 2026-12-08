@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import UIKit
 
 @available(iOS 14.5, *)
 extension UIEventAttribution {

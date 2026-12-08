@@ -7,6 +7,7 @@
 
 import Foundation
 import WebKit
+import Flutter
 
 @available(iOS 11.0, *)
 public class MyCookieManager: ChannelDelegate {

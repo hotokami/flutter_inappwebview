@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import Flutter
 
 public class SafariViewControllerChannelDelegate: ChannelDelegate {
     private weak var safariViewController: SafariViewController?

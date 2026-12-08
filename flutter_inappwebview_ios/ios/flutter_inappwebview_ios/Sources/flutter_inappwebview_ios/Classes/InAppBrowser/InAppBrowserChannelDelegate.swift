@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import Flutter
 
 public class InAppBrowserChannelDelegate: ChannelDelegate {
     public override init(channel: FlutterMethodChannel) {

@@ -7,7 +7,7 @@
 
 import Foundation
 import WebKit
-import OrderedSet
+import Collections
 
 extension WKUserContentController {
     static var WINDOW_ID_PREFIX = "WINDOW-ID-"
@@ -58,12 +58,12 @@ extension WKUserContentController {
             contentWorlds = Set([WKContentWorld.page])
         }
         pluginScripts = [
-            .atDocumentStart: OrderedSet(sequence: []),
-            .atDocumentEnd: OrderedSet(sequence: []),
+            .atDocumentStart: OrderedSet(),
+            .atDocumentEnd: OrderedSet(),
         ]
         userOnlyScripts = [
-            .atDocumentStart: OrderedSet(sequence: []),
-            .atDocumentEnd: OrderedSet(sequence: []),
+            .atDocumentStart: OrderedSet(),
+            .atDocumentEnd: OrderedSet(),
         ]
     }
 
@@ -180,15 +180,15 @@ extension WKUserContentController {
 
     public func removeUserOnlyScript(at index: Int, injectionTime: WKUserScriptInjectionTime) {
         let scriptToRemove = userOnlyScripts[injectionTime]![index]
-        userOnlyScripts[injectionTime]!.removeObject(at: index)
+        userOnlyScripts[injectionTime]!.remove(at: index)
         removeUserScript(scriptToRemove: scriptToRemove)
     }
 
     public func removeAllUserOnlyScripts() {
         let allUserOnlyScripts = Array(userOnlyScripts.compactMap({ $0.value }).joined())
 
-        userOnlyScripts[.atDocumentStart]!.removeAllObjects()
-        userOnlyScripts[.atDocumentEnd]!.removeAllObjects()
+        userOnlyScripts[.atDocumentStart]!.removeAll()
+        userOnlyScripts[.atDocumentEnd]!.removeAll()
 
         removeUserScripts(scriptsToRemove: allUserOnlyScripts)
     }
@@ -209,8 +209,8 @@ extension WKUserContentController {
     public func removeAllPluginScripts() {
         let allPluginScripts = Array(pluginScripts.compactMap({ $0.value }).joined())
 
-        pluginScripts[.atDocumentStart]!.removeAllObjects()
-        pluginScripts[.atDocumentEnd]!.removeAllObjects()
+        pluginScripts[.atDocumentStart]!.removeAll()
+        pluginScripts[.atDocumentEnd]!.removeAll()
 
         removeUserScripts(scriptsToRemove: allPluginScripts)
     }

@@ -6,6 +6,8 @@
 //
 
 import Foundation
+import UIKit
+import Flutter
 
 public class PullToRefreshChannelDelegate: ChannelDelegate {
     private weak var pullToRefreshControl: PullToRefreshControl?

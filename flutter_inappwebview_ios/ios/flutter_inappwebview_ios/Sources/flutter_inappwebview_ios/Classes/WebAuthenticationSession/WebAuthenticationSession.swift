@@ -8,6 +8,7 @@
 import Foundation
 import AuthenticationServices
 import SafariServices
+import Flutter
 
 public class WebAuthenticationSession: NSObject, ASWebAuthenticationPresentationContextProviding, Disposable {
     static let METHOD_CHANNEL_NAME_PREFIX = "com.pichillilorenzo/flutter_webauthenticationsession_"

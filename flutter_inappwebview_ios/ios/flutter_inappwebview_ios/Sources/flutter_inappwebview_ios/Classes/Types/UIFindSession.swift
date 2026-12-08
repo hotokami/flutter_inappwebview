@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import UIKit
 
 public class FindSession: NSObject {
     var resultCount: Int

@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import UIKit
 
 extension UIEdgeInsets {
     public static func fromMap(map: [String: Double]) -> UIEdgeInsets {

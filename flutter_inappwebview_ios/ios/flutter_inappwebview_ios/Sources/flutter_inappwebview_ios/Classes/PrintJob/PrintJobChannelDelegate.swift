@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import Flutter
 
 public class PrintJobChannelDelegate: ChannelDelegate {
     private weak var printJobController: PrintJobController?

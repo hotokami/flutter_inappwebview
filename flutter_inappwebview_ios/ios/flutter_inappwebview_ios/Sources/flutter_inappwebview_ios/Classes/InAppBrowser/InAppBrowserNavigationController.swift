@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import UIKit
 
 public class InAppBrowserNavigationController: UINavigationController {
     var tmpWindow: UIWindow?

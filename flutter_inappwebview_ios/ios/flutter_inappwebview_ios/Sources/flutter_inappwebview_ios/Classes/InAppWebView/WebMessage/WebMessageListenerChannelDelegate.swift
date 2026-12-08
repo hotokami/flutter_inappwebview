@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import Flutter
 
 public class WebMessageListenerChannelDelegate: ChannelDelegate {
     private weak var webMessageListener: WebMessageListener?

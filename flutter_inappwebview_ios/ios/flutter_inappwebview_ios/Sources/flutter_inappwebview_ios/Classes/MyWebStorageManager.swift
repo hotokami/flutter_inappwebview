@@ -7,6 +7,7 @@
 
 import Foundation
 import WebKit
+import Flutter
 
 @available(iOS 9.0, *)
 public class MyWebStorageManager: ChannelDelegate {

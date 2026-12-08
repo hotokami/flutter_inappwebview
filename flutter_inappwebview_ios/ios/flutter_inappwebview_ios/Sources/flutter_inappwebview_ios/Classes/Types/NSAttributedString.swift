@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import UIKit
 
 extension NSAttributedString {
     public static func fromMap(map: [String:Any?]?) -> NSAttributedString? {

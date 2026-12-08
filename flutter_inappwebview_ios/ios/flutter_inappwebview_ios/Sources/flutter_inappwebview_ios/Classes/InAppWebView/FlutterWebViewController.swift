@@ -7,6 +7,7 @@
 
 import Foundation
 import WebKit
+import Flutter
 
 public class FlutterWebViewController: NSObject, FlutterPlatformView, Disposable {
 
