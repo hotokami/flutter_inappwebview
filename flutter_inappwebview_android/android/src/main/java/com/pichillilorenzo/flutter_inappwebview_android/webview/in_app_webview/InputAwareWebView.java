@@ -109,7 +109,10 @@ public class InputAwareWebView extends WebView {
    */
   @Override
   public boolean checkInputConnectionProxy(final View view) {
-    if (useHybridComposition) {
+    // Crashlytics db871bdf: on Android 10 we observed view == containerView (FlutterView).
+    // Our unattached adapter wrapping it became the IME's served view with a window token
+    // but no ViewRootImpl. Android 10's startInputInner dereferences that null root.
+    if (useHybridComposition || Build.VERSION.SDK_INT == Build.VERSION_CODES.Q) {
       return super.checkInputConnectionProxy(view);
     }
     // Check to see if the view param is WebView's ThreadedInputConnectionProxyView.
